@@ -1,32 +1,33 @@
 # Update Fatigue Index (UFI)
 
-This repository contains the implementation of the **Update Fatigue Index (UFI)**,
-a data-driven metric designed to quantify Aadhaar demographic update burden
-across districts and states in India.
+This repository presents the implementation of the **Update Fatigue Index (UFI)**,
+a novel metric designed to quantify Aadhaar demographic update burden
+across Indian districts and states.
 
-## Problem Statement
-Frequent Aadhaar updates indicate hidden administrative burden on citizens.
-Currently, there is no unified metric to identify high-friction regions.
+## Motivation
+Frequent Aadhaar updates impose hidden administrative effort on citizens.
+However, there is no unified metric to identify high-friction regions.
 
-## Solution
-We propose **UFI**, defined as:
+## Proposed Metric
+**Update Fatigue Index (UFI)** is defined as:
 
 UFI = (Total Demographic Updates / Total Aadhaar Enrolments) × 1000
 
-## Data Used
+## Data Sources
 - Aadhaar Demographic Update Dataset
 - Aadhaar Enrolment Dataset  
-(Source: UIDAI / data.gov.in – aggregated, anonymized)
+(Source: UIDAI / data.gov.in – anonymized & aggregated)
 
 ## Methodology
-- Data cleaning and aggregation at district & state levels
+- Data aggregation at district and state levels
 - Denominator stabilization using minimum enrolment threshold
-- Classification into Low / Medium / High fatigue zones
+- Classification into Low / Medium / High fatigue regions
+- Visualization of high-fatigue states
 
 ## Files
-- `notebooks/ufi_analysis.ipynb` – complete Python analysis and visualizations
+- `ufi_analysis.ipynb` – Complete Python analysis and visualizations
 
-## Tools
+## Tools Used
 - Python
 - Pandas
 - Matplotlib
